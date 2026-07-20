@@ -25,5 +25,5 @@ A cryptocurrency dashboard built with React that allows users to search, explore
 - Vite
 - CSS
 - CoinGecko API
-- REST API Integration
+- Rest API Integration
 - React Hooks
