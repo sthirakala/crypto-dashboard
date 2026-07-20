@@ -1,5 +1,9 @@
 # Cryptocurrency Dashboard
 
+## Live Demo
+
+https://crypto-dashboard-jet-omega.vercel.app/
+
 A cryptocurrency dashboard built with React that allows users to search, explore, and sort cryptocurrency market data using the CoinGecko API.
 
 ## Features
